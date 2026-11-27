@@ -7,3 +7,4 @@ node_modules/
 .next/
 .vscode/
 backend/data/
+backend/.fastembed_cache/
